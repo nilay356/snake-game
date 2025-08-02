@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <style>
+  #touch-controls {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    z-index: 1000;
+  }
+
+  #touch-controls button {
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+    font-size: 24px;
+    border-radius: 12px;
+    background-color: #444;
+    color: #fff;
+    border: none;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  }
+</style>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="touch-controls">
+  <button id="up">↑</button>
+  <div>
+    <button id="left">←</button>
+    <button id="down">↓</button>
+    <button id="right">→</button>
+  </div>
+</div>
+
+  
+  <h1>🐍 Snake Game</h1>
+  <button id="startBtn">▶ Start Game</button>
+  <canvas id="gameCanvas" width="400" height="400" style="display: none;"></canvas>
+  <p id="score" style="display: none;">Score: 0</p>
+  <script src="script.js"></script>
+
+  
+</body>
+</html>
